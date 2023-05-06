@@ -8,5 +8,8 @@ git config --global http.proxy 127.0.0.1:%YOUR_VPN_PROXY_PORT%
 git config --global https.proxy 127.0.0.1:%YOUR_VPN_PROXY_PORT%
 ```
 
+# CMake
+CMake is popular in many open source reposities. So it is required to setup CMake and make sure that `cmake` can be found in command line.
+
 # Premake
 Premake is the build tool CatDogEngine is using now. All premake scripts and tools are placed at Engine/Auto directory. 
