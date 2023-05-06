@@ -7,6 +7,11 @@ If your location is in China, VPN is necessary because CatDogEngine contains man
 git config --global http.proxy 127.0.0.1:%YOUR_VPN_PROXY_PORT%
 git config --global https.proxy 127.0.0.1:%YOUR_VPN_PROXY_PORT%
 ```
+If you failed to download large files multiple times, try to use these settings:
+```
+git config --global core.compression 0
+git config http.postbuffer 52428800
+```
 
 # CMake
 CMake is popular in many open source reposities. So it is required to setup CMake and make sure that `cmake` can be found in command line.
