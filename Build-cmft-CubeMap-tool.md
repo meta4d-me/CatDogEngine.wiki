@@ -8,7 +8,7 @@ If you don't have make command, you have multiple options to install it:
 * chocolate
 * ...
 
-After make, it generated multiple project files but vs2013 is too old. You need to copy ..\CatDogEngine\Engine\Source\ThirdParty\bx\tools\bin\<YOUR_PLATFORM>\genie file to cmft repo : ..\cmftStudio\dependency\cmft\dependency\bx\tools\bin\<YOUR_PLATFORM>\genie.exe.
+After make, it generated multiple project files but vs2013 is too old. You need to copy ..\CatDogEngine\Engine\Source\ThirdParty\bx\tools\bin\XXX\genie file to cmft repo : ..\cmftStudio\dependency\cmft\dependency\bx\tools\bin\XXX\genie.exe.
 
 Then you need to modify makefile, search "$(GENIE) --file=scripts/main.lua vs2013". Delete all platforms you don't need to add "$(GENIE) --file=scripts/main.lua vs2022" instead.
 
